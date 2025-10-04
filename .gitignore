@@ -1,0 +1,6 @@
+config.py
+.git
+__pycache__
+*.pyc
+.env
+*.pkl
